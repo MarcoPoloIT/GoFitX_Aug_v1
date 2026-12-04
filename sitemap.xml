@@ -1,11 +1,132 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.gofitx.sg/</loc><lastmod>2026-10-14</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.gofitx.sg/our-membership-plans</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.gofitx.sg/visitor-passes</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.gofitx.sg/personal-training</loc><lastmod>2026-10-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.gofitx.sg/our-equipments</loc><lastmod>2026-10-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.gofitx.sg/pt-jason</loc><lastmod>2026-10-14</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.gofitx.sg/pt-amit</loc><lastmod>2026-10-14</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.gofitx.sg/pt-xin</loc><lastmod>2026-10-14</lastmod><priority>0.6</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.gofitx.sg/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/zh/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/our-membership-plans</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/our-membership-plans"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/our-membership-plans"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/our-membership-plans"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/zh/our-membership-plans</loc>
+    <lastmod>2026-11-21</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/our-membership-plans"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/our-membership-plans"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/our-membership-plans"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/visitor-passes</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/visitor-passes"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/visitor-passes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/visitor-passes"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/zh/visitor-passes</loc>
+    <lastmod>2026-11-21</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/visitor-passes"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/visitor-passes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/visitor-passes"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/personal-training</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/personal-training"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/personal-training"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/personal-training"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/zh/personal-training</loc>
+    <lastmod>2026-11-21</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/personal-training"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/personal-training"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/personal-training"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/our-equipments</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/our-equipments"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/our-equipments"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/our-equipments"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/zh/our-equipments</loc>
+    <lastmod>2026-11-21</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/our-equipments"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/our-equipments"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/our-equipments"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/pt-jason</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/pt-jason"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/pt-jason"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/pt-jason"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/zh/pt-jason</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/pt-jason"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/pt-jason"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/pt-jason"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/pt-amit</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/pt-amit"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/pt-amit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/pt-amit"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/zh/pt-amit</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/pt-amit"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/pt-amit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/pt-amit"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/pt-xin</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/pt-xin"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/pt-xin"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/pt-xin"/>
+  </url>
+  <url>
+    <loc>https://www.gofitx.sg/zh/pt-xin</loc>
+    <lastmod>2026-11-18</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gofitx.sg/pt-xin"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.gofitx.sg/zh/pt-xin"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gofitx.sg/pt-xin"/>
+  </url>
 </urlset>
